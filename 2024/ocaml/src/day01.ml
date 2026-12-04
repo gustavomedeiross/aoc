@@ -67,4 +67,4 @@ let%expect_test _ =
 ;;
 
 let read_file file = In_channel.with_open_bin file In_channel.input_all
-let main () = read_file "./input/day01.txt" |> solve
+let main () = read_file "../input/day01.txt" |> solve
